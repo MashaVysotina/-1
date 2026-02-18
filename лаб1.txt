@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Авторизация и регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+.container {
+    width: 30%;
+    margin: auto;
+}
+
+input[type=text], input[type=password] {
+    padding: 10px;
+    margin-bottom: 10px;
+    display: block;
+    width: 100%;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+h2 {
+    text-align: center;
+}
+<div class="container">
+    <!-- Форма входа -->
+    <h2>Вход</h2>
+    <form id="loginForm">
+        <label for="username">Имя пользователя:</label><br>
+        <input type="text" id="usernameLogin" name="username"><br>
+        <label for="password">Пароль:</label><br>
+        <input type="password" id="passwordLogin" name="password"><br>
+        <button type="submit">Войти</button>
+    </form>
+    
+    <!-- Форма регистрации -->
+    <h2>Регистрация</h2>
+    <form id="registerForm">
+        <label for="newUsername">Имя пользователя:</label><br>
+        <input type="text" id="newUsername" name="newUsername"><br>
+        <label for="newPassword">Пароль:</label><br>
+        <input type="password" id="newPassword" name="newPassword"><br>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
